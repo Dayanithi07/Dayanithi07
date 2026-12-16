@@ -37,7 +37,7 @@
 
 <table>
   <tr>
-    <td width="65%" valign="middle">
+    <td width="72%" valign="middle">
 
 - 🎓 Pursuing **B.E. Computer Science and Engineering** at **SNS College of Engineering** (2024–2028).
 - 🧠 Focused on **Machine Learning, Generative AI, Agentic AI, and AI application development**.
@@ -49,10 +49,13 @@
 - 🎯 Interested in building reliable, data-driven products that improve decision-making, automation, and operational efficiency.
 
     </td>
-    <td width="35%" align="center" valign="middle">
-      <!-- Replace this file with your profile photo or custom avatar. -->
-      <img src="./assets/profile.png" width="220" alt="Dayanithi profile photo or avatar">
-    </td>
+    <td width="28%" align="center" valign="middle">
+  <img
+    src="./assets/profile.webp"
+    width="180"
+    alt="Dayanithi profile photo"
+  >
+</td>
   </tr>
 </table>
 
