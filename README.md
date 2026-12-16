@@ -5,7 +5,7 @@
 
 <p align="center">
   <img
-    src="./assets/banner-dark.png"
+    src="./assets/banner-dark.jpg"
     width="100%"
     alt="Dayanithi's GitHub profile banner"
   >
