@@ -1,16 +1,15 @@
 <!-- =========================================================
      DAYANITHI M. | GITHUB PROFILE
-     Place profile images in the assets/ folder:
-       assets/banner-dark.png
-       assets/banner-light.png
-       assets/profile.png
+     Banner: assets/banner-dark.png
 ========================================================= -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
-  <img src="./assets/banner-dark.png" width="100%" alt="Dayanithi's GitHub profile banner">
-</picture>
+<p align="center">
+  <img
+    src="./assets/banner-dark.png"
+    width="100%"
+    alt="Dayanithi's GitHub profile banner"
+  >
+</p>
 
 <div align="center">
 
